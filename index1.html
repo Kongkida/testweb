@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Static HTML">
+  <title>PiPanel | Raspberry Pi Test Site</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-mark">π</span>
+      <span>
+        Pi<span class="brand-light">Panel</span>
+        <small>RASPBERRY PI • STATIC DEMO</small>
+      </span>
+    </a>
+
+    <nav>
+      <a class="active" href="#overview">Overview</a>
+      <a href="#tools">Tools</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="เปลี่ยนธีม">☼ <span>Theme</span></button>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="overview">
+      <div>
+        <div class="eyebrow"><span class="live-dot"></span> SYSTEM ONLINE <span class="eyebrow-divider">/</span> LOCAL WEB TEST</div>
+        <h1>Small board.<br><span>Big possibilities.</span></h1>
+        <a class="primary-btn" href="#tools">เริ่มทดลองใช้งาน <span>↘</span></a>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="pi-chip">
+          <span>π</span>
+          <small>RASPBERRY<br>PI</small>
+        </div>
+        <span class="float-tag tag-a">HTML <b>5</b></span>
+        <span class="float-tag tag-b">CSS <b>3</b></span>
+        <span class="float-tag tag-c">JS <b>ES6</b></span>
+      </div>
+    </section>
+
+    <section class="section-heading">
+      <div>
+        <div class="eyebrow">LIVE PREVIEW</div>
+        <h2>Dashboard overview</h2>
+      </div>
+      <div class="clock" id="clock">--:--:--</div>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card">
+        <div class="stat-top">
+          <span>Connection</span>
+          <span class="icon-bubble green">⌁</span>
+        </div>
+        <strong class="stat-value"><i class="status-dot"></i> Ready</strong>
+        <p>เว็บไซต์กำลังทำงานในเบราว์เซอร์</p>
+      </article>
+
+      <article class="stat-card">
+        <div class="stat-top">
+          <span>Page visits</span>
+          <span class="icon-bubble purple">↗</span>
+        </div>
+        <strong class="stat-value" id="visitCount">1</strong>
+        <p>นับจำนวนครั้งที่เปิดหน้านี้ในแท็บ</p>
+      </article>
+
+      <article class="stat-card">
+        <div class="stat-top">
+          <span>Local time</span>
+          <span class="icon-bubble orange">◷</span>
+        </div>
+        <strong class="stat-value" id="timeValue">--:--</strong>
+        <p id="dateValue">กำลังอ่านวันที่...</p>
+      </article>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">INTERACTIVE COMPONENTS</div>
+          <h2>ลองใช้งานเครื่องมือ</h2>
+        </div>
+        <span class="section-note">JavaScript demo</span>
+      </div>
+
+      <div class="tools-grid">
+        <article class="tool-card">
+          <div class="tool-icon purple">⌁</div>
+          <h3>คลิกทดสอบ</h3>
+          <p>ทดลองการทำงานของปุ่มและตัวแปร JavaScript</p>
+          <div class="counter-row">
+            <span>จำนวนคลิก</span>
+            <strong id="counter">0</strong>
+          </div>
+          <div class="button-row">
+            <button class="action-btn" id="addBtn">เพิ่มค่า +1</button>
+            <button class="subtle-btn" id="resetBtn">รีเซ็ต</button>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon orange">⌕</div>
+          <h3>ทดสอบข้อความ</h3>
+          <p>พิมพ์ข้อความเพื่อทดสอบการรับค่าจาก Input</p>
+          <label class="input-label" for="messageInput">ข้อความของคุณ</label>
+          <div class="input-row">
+            <input id="messageInput" type="text" placeholder="พิมพ์ข้อความที่นี่...">
+            <button id="sendBtn" class="action-btn">ส่ง</button>
+          </div>
+          <div class="message-output" id="messageOutput">ผลลัพธ์จะแสดงตรงนี้</div>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon green">⌘</div>
+          <h3>ข้อมูลเบราว์เซอร์</h3>
+          <p>ตรวจสอบข้อมูลพื้นฐานจากอุปกรณ์ที่เปิดเว็บ</p>
+          <div class="info-line"><span>ภาษา</span><b id="browserLang">-</b></div>
+          <div class="info-line"><span>ขนาดหน้าจอ</span><b id="screenSize">-</b></div>
+          <div class="info-line"><span>แพลตฟอร์ม</span><b id="platform">-</b></div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 PiPanel Demo-by 16832014</span>
+      <span>Made for Raspberry Pi <b>●</b></span>
+    </footer>
+  </main>
+</body>
+</html>
